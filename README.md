@@ -30,9 +30,11 @@ I work on the core backend and on the AWS infrastructure, all of it written as c
 
 ### e-Consulter, at HACK-CMP
 
-A crisis management platform from Germany, built by 28 people from 16 countries, where I work full stack and the meetings are in English
+A crisis management platform from Germany, built by volunteers, 28 people from 16 countries
 
-`ASP.NET MVC` `React`
+I take care of the technical side: I write and share out the tasks, review what comes in and still write code, and the meetings are in English
+
+`.NET 8` `React` `PostgreSQL`
 
 ## Open source
 
