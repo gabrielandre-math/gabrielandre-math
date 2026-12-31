@@ -22,7 +22,7 @@ I take care of it from the domain model and the API to the web app and the infra
 
 ### Meddie Pro, at Doctor Meddie
 
-A US health company whose portal is used by more than 480 clinics and providers in 18 countries
+A US health company with a portal where clinics manage their page, their bookings and their video consultations
 
 I work on the core backend and on the AWS infrastructure, all of it written as code
 
