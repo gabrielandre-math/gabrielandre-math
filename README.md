@@ -1,75 +1,82 @@
-# Gabriel André
+<p align="center">
+  <a href="https://gabrielandre-math.github.io/gandr/editor/"><picture><source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="assets/hero-phone-dark.svg"><source media="(max-width: 640px)" srcset="assets/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="A program in Gandr and what it prints: Hi, I'm Gabriel André. I built the platform a franchise network works on. I built a programming language, this one. I built a desktop for Linux"></picture></a>
+</p>
 
-**Backend Software Engineer** | C# .NET | AWS | Event-Driven Architecture | Rio de Janeiro, Brazil
+I'm a software engineer in Rio de Janeiro, and most of my work is C# and .NET on AWS
 
-I design and ship production backends end to end: domain modeling, APIs, messaging, infrastructure as code and deployment.
+The program above is real: it is written in Gandr, the language I made, and you can [run it in your browser](https://gabrielandre-math.github.io/gandr/editor/)
 
-Deep technical solutions emerge from understanding the product, not just the code.
+## At work
 
----
+My code at work is private, so here is what it does
 
-## What I'm building
+### BOATLUX® Hub
 
-- **Boatlux Hub** (BOATLUX): the company's corporate intranet, live in production. 22 integrated modules (work management, LMS, IT service desk, HR, asset management, sales CRM), 350+ API endpoints and 8 real-time SignalR channels. Modular monolith with Clean Architecture, DDD, CQRS, Outbox pattern and event-driven messaging (MassTransit + RabbitMQ/SQS) on AWS.
-- **Meddie Pro** (Doctor Meddie, US HealthTech): core backend and AWS infrastructure for a secure clinical platform, provisioned as code.
-- **e-Consulter** (HACK-CMP, Germany): full stack development in an international team of 28 people from 16 countries.
+In 2024 I was an intern at BOATLUX®, a boat-sharing company in Rio, where support requests arrived through informal channels, so I built a ticketing system for them
 
-Before that, I led the migration of Java monoliths to .NET 8 services at BOATLUX and built Flutter apps with BLoC.
+Two years later the whole franchise network of the company works on the Hub, the platform I designed and built, with tickets, ideas, indicators, documents and announcements in three languages
 
----
+I take care of it from the domain model and the API to the web app and the infrastructure, and [this page](https://hub.boatlux.com.br/novidades) shows what is live
 
-## Stack
+`.NET 10` `React 19` `PostgreSQL` `Redis` `Amazon SQS` `Terraform`
 
-**Backend**  
-![.NET](https://img.shields.io/badge/.NET_8-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
+### Meddie Pro, at Doctor Meddie
 
-**Architecture**  
-![DDD](https://img.shields.io/badge/DDD-30363D?style=for-the-badge)
-![CQRS](https://img.shields.io/badge/CQRS-30363D?style=for-the-badge)
-![Clean Architecture](https://img.shields.io/badge/Clean_Architecture-30363D?style=for-the-badge)
-![Event Driven](https://img.shields.io/badge/Event--Driven-30363D?style=for-the-badge)
-![Modular Monolith](https://img.shields.io/badge/Modular_Monolith-30363D?style=for-the-badge)
+A US health company whose portal is used by more than 480 clinics and providers in 18 countries
 
-**Cloud & Infrastructure**  
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge)
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Keycloak](https://img.shields.io/badge/Keycloak-4D4D4D?style=for-the-badge&logo=keycloak&logoColor=white)
-![Sentry](https://img.shields.io/badge/Sentry-362D59?style=for-the-badge&logo=sentry&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+I work on the core backend and on the AWS infrastructure, all of it written as code
 
-**Data & Messaging**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
+`.NET 8` `AWS` `Terraform` `DynamoDB`
 
-**Frontend & Mobile**  
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+### e-Consulter, at HACK-CMP
 
----
+A crisis management platform from Germany, built by 28 people from 16 countries, where I work full stack and the meetings are in English
+
+`ASP.NET MVC` `React`
+
+## Open source
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielandre-math/gandr"><img src="assets/gandr.webp" width="100%" alt="The Gandr logo with its ten mascots"></a>
+      <h3><a href="https://github.com/gabrielandre-math/gandr">Gandr</a></h3>
+      <p>A programming language in Portuguese for the first years of computer science, with an editor that shows the memory of the program line by line</p>
+      <p>Written from scratch in Rust, and it runs in the browser</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielandre-math/skerry"><img src="assets/skerry.webp" width="100%" alt="The Skerry desktop at dusk, with widgets, three windows and the dock"></a>
+      <h3><a href="https://github.com/gabrielandre-math/skerry">Skerry</a></h3>
+      <p>A dock, a menu bar, glass panels and wallpapers that move, for Omarchy on Linux</p>
+      <p>I made it for the computer I use all day, with 11 themes to go along</p>
+    </td>
+  </tr>
+</table>
+
+## Products of my own
+
+These are commercial, so the code stays closed
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>Grifo</h3>
+      <p>Study app for ENEM, the exam that opens Brazilian universities, built around the essay</p>
+      <p><code>.NET 10</code> <code>Angular</code> <code>Flutter</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>LingoRewind</h3>
+      <p>English by ear with what you already watch: two subtitles at once, and the lines you missed come back for review</p>
+      <p><code>Flutter</code> <code>Browser extension</code></p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>Nullversity</h3>
+      <p>Software engineering learned by building, with exercises checked by running your code</p>
+      <p><code>.NET 10</code> <code>Angular</code> <code>PostgreSQL</code></p>
+    </td>
+  </tr>
+</table>
 
 ## Contact
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/gabrielandredev/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <a href="mailto:gabrieldevpyc@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
-  </a>
-</div>
-
----
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=gabrielandre-math&color=0078D7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-</div>
+[LinkedIn](https://www.linkedin.com/in/gabrielandredev/) or [e-mail](mailto:gabrieldevpyc@gmail.com), in English or Portuguese
