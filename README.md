@@ -60,16 +60,19 @@ These are commercial, so the code stays closed
 <table>
   <tr>
     <td width="33%" valign="top">
+      <img src="assets/grifo.webp" width="100%" alt="Grifo">
       <h3>Grifo</h3>
       <p>Study app for ENEM, the exam that opens Brazilian universities, built around the essay</p>
       <p><code>.NET 10</code> <code>Angular</code> <code>Flutter</code></p>
     </td>
     <td width="33%" valign="top">
+      <img src="assets/lingorewind.webp" width="100%" alt="LingoRewind">
       <h3>LingoRewind</h3>
       <p>English by ear with what you already watch: two subtitles at once, and the lines you missed come back for review</p>
       <p><code>Flutter</code> <code>Browser extension</code></p>
     </td>
     <td width="33%" valign="top">
+      <img src="assets/nullversity.webp" width="100%" alt="Nullversity">
       <h3>Nullversity</h3>
       <p>Software engineering learned by building, with exercises checked by running your code</p>
       <p><code>.NET 10</code> <code>Angular</code> <code>PostgreSQL</code></p>
