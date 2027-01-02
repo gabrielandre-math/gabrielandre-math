@@ -47,10 +47,24 @@ I take care of the technical side: I write and share out the tasks, review what 
       <p>Written from scratch in Rust, and it runs in the browser</p>
     </td>
     <td width="50%" valign="top">
+      <a href="https://github.com/gabrielandre-math/zensphere-os"><img src="assets/zensphere.webp" width="100%" alt="The Zensphere OS desktop with its widgets, Files and the dock"></a>
+      <h3><a href="https://github.com/gabrielandre-math/zensphere-os">Zensphere OS</a></h3>
+      <p>A Linux distribution built on Omarchy, which is Arch and Hyprland, with a graphical installer and signed updates</p>
+      <p>Tested in virtual machines so far. <a href="https://gabrielandre-math.github.io/zensphere-os/">See it move</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <a href="https://github.com/gabrielandre-math/skerry"><img src="assets/skerry.webp" width="100%" alt="The Skerry desktop at dusk, with widgets, three windows and the dock"></a>
       <h3><a href="https://github.com/gabrielandre-math/skerry">Skerry</a></h3>
-      <p>A dock, a menu bar, glass panels and wallpapers that move, for Omarchy on Linux</p>
-      <p>I made it for the computer I use all day, with 11 themes to go along</p>
+      <p>The desktop inside Zensphere OS, which also installs over an existing Omarchy: dock, menu bar, glass panels and wallpapers that move</p>
+      <p>Written in QML and Rust, <a href="https://omarchyplugins.com/plugin.html?id=io.github.gabrielandre-math.skerry">listed in the Omarchy plugin marketplace</a>, with 11 themes in the <a href="https://github.com/omacom/omarchy-theme-registry">Omarchy theme registry</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/gabrielandre-math/zeno-assistant"><img src="assets/zeno.webp" width="100%" alt="The Zeno Assistant card on the desktop and a conversation with an answer waiting for approval"></a>
+      <h3><a href="https://github.com/gabrielandre-math/zeno-assistant">Zeno Assistant</a></h3>
+      <p>One conversation for your agents and your services on Omarchy, which asks before anything is sent</p>
+      <p>Part of Skerry, and also available on its own</p>
     </td>
   </tr>
 </table>
